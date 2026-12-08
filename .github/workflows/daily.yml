@@ -5,8 +5,8 @@ name: daily
 
 on:
   schedule:
-    - cron: '0 21 * * *'   # 06:00 KST
-    - cron: '0 3 * * *'    # 12:00 KST (아침 수집이 연결 실패했을 때 재시도 겸)
+    - cron: '17 21 * * *'  # 06:17 KST (정각은 GitHub 예약 혼잡 시간대라 피함)
+    - cron: '43 3 * * *'   # 12:43 KST (아침 수집이 연결 실패했을 때 재시도 겸)
   workflow_dispatch:        # Actions 탭에서 수동 실행 버튼
     inputs:
       regate:

@@ -69,7 +69,7 @@ node src/summarize.js --force          # 전부 다시
 1. 이 폴더를 GitHub 저장소로 push
 2. Settings → Secrets → `GOV24_API_KEY`, `ANTHROPIC_API_KEY`
 3. Settings → Pages → Source: GitHub Actions
-4. 매일 06:00 KST 자동 실행 (`.github/workflows/daily.yml`), 수동 실행은 Actions 탭
+4. 매일 06:17·12:43 KST 자동 실행 (`.github/workflows/daily.yml`), 수동 실행은 Actions 탭
 
 ## 정확도 설계
 
