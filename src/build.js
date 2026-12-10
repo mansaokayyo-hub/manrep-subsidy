@@ -181,7 +181,7 @@ function indexPage() {
   const body = `
 <section class="hero compact">
   <div><h1>${esc(site.heroTitle || '전국 소상공인 지원사업, 한눈에')}</h1>${site.heroText ? `<p>${esc(site.heroText)}</p>` : ''}</div>
-  <div class="meta"><span>공고 수집 ${esc(fmtDateKo(collectedAt))}${staleSources.length ? ` (${esc(staleSources.join(', '))})` : ''}</span><span>사장님 대상 ${core.length}건</span><span>출처 ${esc(sourceLabels)}</span></div>
+  <div class="meta"><span>공고 수집 ${esc(fmtDateKo(collectedAt))}${staleSources.length ? ` (${esc(staleSources.join(', '))})` : ''}</span><span id="core-count">사장님 대상 ${core.length}건</span><span>출처 ${esc(sourceLabels)}</span></div>
 </section>
 ${renderNotice()}
 ${banner}
@@ -267,7 +267,7 @@ function detailPage(p) {
 <article class="detail">
   ${p.status === '마감' ? `<div class="expired">이 공고는 ${esc(fmtDateKo(p.deadline))}에 접수가 끝났어요. 비슷한 공고는 <a href="../index.html">전체 목록</a>에서 찾아보세요.</div>` : ''}
   <header class="dhead">
-    <span class="badge ${p.status}">${STATUS_LABEL[p.status]}</span>
+    <span class="badge ${p.status}"${p.deadline ? ` data-deadline="${p.deadline}"` : ''}>${STATUS_LABEL[p.status]}</span>
     <h1>${esc(p.title)}</h1>
     <p class="lead">${esc(p.summary)}</p>
     <div class="tags">${[...p.targets.map((t) => `<span class="tag">${esc(t)}</span>`), ...p.types.map((t) => `<span class="tag t2">${esc(t)}</span>`)].join('')}</div>
@@ -277,7 +277,9 @@ function detailPage(p) {
     ${side}
   </div>
 </article>`;
+  // 상태 배지: 사이트가 다시 만들어지기 전에 마감일이 지났으면 보는 사람의 오늘(KST) 기준으로 '마감'으로 바꿈 (목록 app.js 와 같은 기준)
   const script = `<script>
+(function(){var b=document.querySelector('.dhead .badge[data-deadline]');if(!b)return;var t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);if(b.dataset.deadline<t){b.className='badge 마감';b.textContent='마감';}})();
 (function(){var boxes=[].slice.call(document.querySelectorAll('.citem input'));var v=document.getElementById('verdict');if(!boxes.length||!v)return;
 function run(){var on=function(k){return boxes.filter(function(b){return b.dataset.kind===k});};
 var must=on('필수'),one=on('택1'),bad=on('제외');var mOk=must.filter(function(b){return b.checked}).length,oOk=one.some(function(b){return b.checked}),bOn=bad.filter(function(b){return b.checked}).length;

@@ -1,7 +1,16 @@
 /* 목록 페이지 — 필터/검색/정렬/더보기. 데이터는 index.html 에 JSON으로 박혀 있음(파일로 열어도 동작). */
 (function () {
   const D = JSON.parse(document.getElementById('data').textContent);
-  const items = D.items;
+  // 사이트가 다시 만들어지기 전(GitHub 예약 실행이 몇 시간씩 밀림)에도 그날 마감된 공고가 "마감 임박"으로 남지 않게,
+  // 보는 사람의 오늘(KST) 기준으로 상태를 다시 매긴다 — build.js 의 statusOf 와 같은 규칙. 마감 지난 건 목록에서 뺀다.
+  const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  function statusToday(it) {
+    if (it.deadline && it.deadline < TODAY) return '마감';
+    if (it.start && it.start > TODAY) return '예정';
+    if (it.deadline) return Math.round((Date.parse(it.deadline) - Date.parse(TODAY)) / 86400000) <= 7 ? '마감임박' : '접수중';
+    return it.status; // 상시 · 공고별은 날짜와 무관
+  }
+  const items = D.items.map((it) => ({ ...it, status: statusToday(it) })).filter((it) => it.status !== '마감');
   const TAX = D.taxonomy;
   const CORE = D.core || ['소상공인', '예비창업자', '폐업·재창업']; // 대상 칩을 안 고르면 이 대상만 (스타트업·중소기업 전용은 칩으로)
   const PAGE = 12;
@@ -99,6 +108,20 @@
     $('#more').textContent = `더 보기 (${Math.max(rest, 0)}건 남음)`;
   }
 
+  // 위 통계 칸(.stat .n)과 히어로 "사장님 대상 N건"을 다시 매긴 상태로 덮어쓰기 (build.js indexPage 와 같은 규칙: 사장님 대상(CORE)만 셈)
+  function renderStats() {
+    const core = items.filter((it) => it.targets.some((t) => CORE.includes(t)));
+    const n = (f) => core.filter(f).length;
+    const counts = {
+      open: n((p) => p.status === '접수중' || p.status === '마감임박'),
+      soon: n((p) => p.status === '마감임박'),
+      always: n((p) => p.status === '상시'),
+      check: n((p) => p.status === '공고별'),
+    };
+    for (const [k, v] of Object.entries(counts)) { const el = $(`.stat[data-stat="${k}"] .n`); if (el) el.textContent = v; }
+    const cc = $('#core-count'); if (cc) cc.textContent = `사장님 대상 ${core.length}건`;
+  }
+
   function update(reset = true) { if (reset) state.shown = PAGE; writeHash(); renderFilters(); renderList(); }
 
   document.addEventListener('click', (e) => {
@@ -126,5 +149,5 @@
     }
   } catch { /* 무시 */ }
 
-  readHash(); update();
+  renderStats(); readHash(); update();
 })();
