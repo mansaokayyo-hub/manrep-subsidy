@@ -83936,7 +83936,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "329b02f18c54",
@@ -84129,7 +84129,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2f44f1775d4c",
@@ -84314,7 +84314,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4e6718515687",
@@ -84408,7 +84408,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5d39ac7d4c85",
@@ -85380,7 +85380,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "774dafa1bab0",
@@ -85761,7 +85761,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1dde79bee537",
@@ -86258,7 +86258,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "fa213e097b3b",
@@ -86754,7 +86754,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8bbce5b1f28d",
@@ -87040,7 +87040,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -87090,7 +87090,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9237b08dea19",
@@ -87188,7 +87188,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d27ad567ea00",
@@ -87283,7 +87283,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f9d77eaf3f40",
@@ -87965,7 +87965,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d666d712edcb",
@@ -88056,7 +88056,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8c0e106ca759",
@@ -88145,7 +88145,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7c3d9f64fdcd",
@@ -88240,7 +88240,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a928ecae17af",
@@ -88338,7 +88338,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "746e63218976",
@@ -88538,7 +88538,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "005ef657dee6",
@@ -88638,7 +88638,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8ee07c88989d",
@@ -88743,7 +88743,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1cdacda2730c",
@@ -88923,7 +88923,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "291a754d260b",
@@ -89021,7 +89021,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c4919cd5129e",
@@ -89112,7 +89112,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d48cc47bfab6",
@@ -89214,7 +89214,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b888e3db9261",
@@ -89584,7 +89584,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ce301377bb16",
@@ -89767,7 +89767,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a3463a92ff34",
@@ -90249,7 +90249,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6f002e520f52",
@@ -90743,7 +90743,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4df5fac1208c",
@@ -91024,7 +91024,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0111609c6843",
@@ -91118,7 +91118,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ca7e412aa08b",
@@ -91220,7 +91220,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3df2055aa916",
@@ -91408,7 +91408,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "740cf83474b9",
@@ -91696,7 +91696,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "fa9464a00536",
@@ -91790,7 +91790,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a41d98d2c583",
@@ -91994,7 +91994,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "51aa681b5248",
@@ -92093,7 +92093,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "921af8ff4e81",
@@ -92764,7 +92764,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "44f601efd437",
@@ -92957,7 +92957,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f4da8717ecdf",
@@ -93051,7 +93051,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f09a044db3e4",
@@ -93144,7 +93144,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2e0cff35c975",
@@ -93421,7 +93421,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d50f263ca840",
@@ -93515,7 +93515,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f0c2fc4aea44",
@@ -93617,7 +93617,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "739566c666da",
@@ -94017,7 +94017,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b7c6c3d2982e",
@@ -94160,7 +94160,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6c2509e9273b",
@@ -94263,7 +94263,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8c5df61ebc02",
@@ -94353,7 +94353,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1d3bf5e82136",
@@ -94442,7 +94442,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "21c9cc791a1e",
@@ -94626,7 +94626,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6a940276370a",
@@ -94818,7 +94818,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "890648f40846",
@@ -95024,7 +95024,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1078b9b1230c",
@@ -95397,7 +95397,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "79fe903e4a6b",
@@ -95500,7 +95500,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d9cb11f8c966",
@@ -95594,7 +95594,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "06b0503b25fb",
@@ -95794,7 +95794,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "839dc5c5ac0a",
@@ -95987,7 +95987,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "42b7069c2c45",
@@ -96183,7 +96183,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "33454d4fb32d",
@@ -96276,7 +96276,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "dcc5973c3c79",
@@ -96481,7 +96481,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5530d615816d",
@@ -96668,7 +96668,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2a502a04cf3a",
@@ -97073,7 +97073,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9dfc3896f132",
@@ -97166,7 +97166,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "95c8b9cf7734",
@@ -97252,7 +97252,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c25099972ea4",
@@ -97355,7 +97355,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e696e078758b",
@@ -97452,7 +97452,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "95d99216d621",
@@ -97551,7 +97551,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8d8046cfb4af",
@@ -97755,7 +97755,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "16492626b796",
@@ -97846,7 +97846,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "eab43cf9f5d3",
@@ -98140,7 +98140,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "80d80c067084",
@@ -98335,7 +98335,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "42df18d28824",
@@ -98435,7 +98435,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "72d0155f976e",
@@ -98617,7 +98617,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "47bd14fd5e90",
@@ -98731,7 +98731,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "20795fcf6122",
@@ -98821,7 +98821,7 @@
     "status": "상시",
     "firstSeen": "2026-10-09",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": {
       "hash": "ce387d5ca158",
       "model": "claude-opus-5-5",
@@ -98898,7 +98898,8 @@
       "applyFails": 0,
       "detailFails": 2,
       "why": "원문: UND_ERR_CONNECT_TIMEOUT"
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000125856": {
     "id": "PBLN_000000000125856",
@@ -99029,7 +99030,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "decb61a2b593",
@@ -99119,7 +99120,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c6fb46a4d2c1",
@@ -99305,7 +99306,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8169cc72a931",
@@ -99409,7 +99410,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "05071e708d35",
@@ -99502,7 +99503,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4a35d2c76764",
@@ -99599,7 +99600,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7d2716f4e8ef",
@@ -99703,7 +99704,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3f69d87f62bb",
@@ -99801,7 +99802,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b14a77b13e1f",
@@ -99903,7 +99904,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9bf08f466d22",
@@ -99997,7 +99998,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ffeb38d7e022",
@@ -100093,7 +100094,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "36278a1849dd",
@@ -100377,7 +100378,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "363cd477105e",
@@ -100475,7 +100476,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b3e5787292db",
@@ -100575,7 +100576,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "568d4e69e39c",
@@ -100673,7 +100674,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a0c6660e5981",
@@ -100771,7 +100772,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4da34b3213c2",
@@ -100870,7 +100871,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "20a222a39513",
@@ -100968,7 +100969,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "525dc87d1a97",
@@ -101074,7 +101075,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0b954f9e43ac",
@@ -101255,7 +101256,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7eb1452a4a83",
@@ -101345,7 +101346,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "05a6c66203ec",
@@ -101542,7 +101543,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "405e1789e3f8",
@@ -101742,7 +101743,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "483a2976282a",
@@ -101836,7 +101837,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d3f699dbfb69",
@@ -101933,7 +101934,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7089aa886151",
@@ -102040,7 +102041,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "fa10cf2b053f",
@@ -102139,7 +102140,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5ad004bfdcdf",
@@ -102236,7 +102237,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "294edfb86c5a",
@@ -102325,7 +102326,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b7920694ea76",
@@ -102416,7 +102417,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "58eb3460a74a",
@@ -102697,7 +102698,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "cb8e326b354b",
@@ -102781,7 +102782,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b50c36bdd13d",
@@ -102890,7 +102891,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d8246e78b9b1",
@@ -103082,7 +103083,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "47a79f0da4d1",
@@ -103176,7 +103177,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "cfa96b501ef7",
@@ -103275,7 +103276,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "48b0856478ee",
@@ -103468,7 +103469,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "09deb09b3740",
@@ -103757,7 +103758,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "cfccc309d5b1",
@@ -103858,7 +103859,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c30dbf7eb4d6",
@@ -103949,7 +103950,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "973b816d7038",
@@ -104056,7 +104057,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7b5c444da4d7",
@@ -104151,7 +104152,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "43f2f56cae78",
@@ -104245,7 +104246,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2b3929d3447f",
@@ -104719,7 +104720,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8210625fb3bb",
@@ -104920,7 +104921,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3e532144e103",
@@ -105118,7 +105119,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e301c5667301",
@@ -105315,7 +105316,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "97cedb0c985c",
@@ -105511,7 +105512,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1f99d240a0df",
@@ -105599,7 +105600,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c357b508bdf6",
@@ -105698,7 +105699,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7e927a636227",
@@ -105792,7 +105793,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "06f240873a06",
@@ -106083,7 +106084,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9e4907f44dfc",
@@ -106177,7 +106178,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d9212720542c",
@@ -106280,7 +106281,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "320161e6ccdc",
@@ -106659,7 +106660,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3b10fd8e485c",
@@ -106854,7 +106855,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "eac16886af1e",
@@ -107247,7 +107248,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "16aa3a2c7e58",
@@ -107342,7 +107343,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a881b6e32659",
@@ -107620,7 +107621,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d995313bec88",
@@ -107709,7 +107710,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e5471a6737ef",
@@ -107805,7 +107806,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "236875ffc3a0",
@@ -107900,7 +107901,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1a326007d1e5",
@@ -108107,7 +108108,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "be7fe8d19ccd",
@@ -108202,7 +108203,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9c6e524c86d4",
@@ -108305,7 +108306,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8bb04977fb2c",
@@ -108402,7 +108403,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3312981c85b4",
@@ -108498,7 +108499,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "efdf369a1324",
@@ -108771,7 +108772,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0ad08c893967",
@@ -108949,7 +108950,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "89b4778a9831",
@@ -109326,7 +109327,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4661f16cadc4",
@@ -109422,7 +109423,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7f3bbfa4c8f7",
@@ -109527,7 +109528,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3b3017535c41",
@@ -109617,7 +109618,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "65001148a920",
@@ -109711,7 +109712,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c9e9c4dee7b8",
@@ -109993,7 +109994,7 @@
     "status": "상시",
     "firstSeen": "2026-10-09",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": {
       "hash": "533e6fe35c7f",
       "model": "claude-opus-5-5",
@@ -110062,7 +110063,8 @@
       "applyFails": 0,
       "detailFails": 2,
       "why": "원문: UND_ERR_CONNECT_TIMEOUT"
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000123587": {
     "id": "PBLN_000000000123587",
@@ -110671,7 +110673,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b2d623f18f62",
@@ -115745,7 +115747,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4204c9db5ede",
@@ -118396,7 +118398,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6a7384976b4d",
@@ -120558,7 +120560,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "11e29d4d5450",
@@ -121807,7 +121809,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d8312d5e1349",
@@ -121905,7 +121907,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f03c8dc09d18",
@@ -122274,7 +122276,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c1872f79963c",
@@ -122361,7 +122363,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0659346ce79d",
@@ -122457,7 +122459,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2d1960a9fec5",
@@ -122929,7 +122931,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "acd0da82a110",
@@ -123023,7 +123025,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c3b1301e5221",
@@ -123121,7 +123123,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "961b014320a7",
@@ -123219,7 +123221,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9367bfef221d",
@@ -123317,7 +123319,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a533be8a95ad",
@@ -123410,7 +123412,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "dca95aa0c7a3",
@@ -123804,7 +123806,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7a7a2191b4e8",
@@ -123898,7 +123900,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8069b6e513b4",
@@ -124194,7 +124196,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "61c995553ce8",
@@ -124283,7 +124285,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "562e932b9776",
@@ -124375,7 +124377,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ebc96f7c15bc",
@@ -124574,7 +124576,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1ee682175209",
@@ -124675,7 +124677,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -124725,7 +124727,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "793cd01ddedb",
@@ -124824,7 +124826,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "44b4221b47ea",
@@ -125115,7 +125117,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ef8e5c700e76",
@@ -125219,7 +125221,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3ece6279a14d",
@@ -125317,7 +125319,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "bee1e5cd9811",
@@ -125787,7 +125789,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c73e5aa5ae41",
@@ -125881,7 +125883,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3ea9a50dd645",
@@ -125978,7 +125980,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "96c5b14f700c",
@@ -126071,7 +126073,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a13da5fba48f",
@@ -126269,7 +126271,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "dd91ec2058b9",
@@ -126458,7 +126460,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -126606,7 +126608,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9098deae0716",
@@ -130123,7 +130125,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "818a04f948b1",
@@ -131447,7 +131449,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1f438401bb43",
@@ -131565,7 +131567,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "22bf70bcbe28",
@@ -131661,7 +131663,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e6527a99c241",
@@ -132045,7 +132047,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1ff67aed8b10",
@@ -132170,7 +132172,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e713a247af3a",
@@ -132261,7 +132263,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f6dc327a4980",
@@ -132357,7 +132359,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1f070af75fef",
@@ -132872,7 +132874,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4adf25166db6",
@@ -132988,7 +132990,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5b352d63591e",
@@ -133086,7 +133088,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "21fd724285b7",
@@ -133176,7 +133178,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4ddb7f79b53d",
@@ -133278,7 +133280,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "95a1afc29499",
@@ -133380,7 +133382,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "00e5c287c297",
@@ -133498,7 +133500,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9a05b1d9259c",
@@ -133822,7 +133824,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "973ebe1c8ab2",
@@ -133918,7 +133920,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1e2e0a5cc80c",
@@ -134129,7 +134131,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "bc1ce02b314b",
@@ -134333,7 +134335,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a4cef56a22d1",
@@ -134438,7 +134440,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a31c1fa7d8e7",
@@ -134534,7 +134536,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "400fc0eef9a0",
@@ -134732,7 +134734,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6cea5791bcb7",
@@ -134827,7 +134829,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "20e7d5b5d838",
@@ -135044,7 +135046,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f8b3d3eabd17",
@@ -135142,7 +135144,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "011c2790847f",
@@ -135233,7 +135235,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "41e48aac2a01",
@@ -135333,7 +135335,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2b439c802403",
@@ -135436,7 +135438,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b30ee2f92eda",
@@ -135530,7 +135532,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "97b139ec0089",
@@ -135725,7 +135727,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "947c94b2d146",
@@ -135834,7 +135836,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -136088,7 +136090,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "768ba4bcc148",
@@ -136182,7 +136184,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2f457b620d25",
@@ -136279,7 +136281,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b2daea7b6179",
@@ -136382,7 +136384,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "58bbf7a1639f",
@@ -136478,7 +136480,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8e55a14eb712",
@@ -136677,7 +136679,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4551f8e0d709",
@@ -137105,7 +137107,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "97436320e9df",
@@ -137516,7 +137518,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b4a4731f442b",
@@ -137608,7 +137610,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5876932042bb",
@@ -137712,7 +137714,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d48aa49ef35c",
@@ -137812,7 +137814,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d9411151773a",
@@ -137911,7 +137913,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "36704af36cca",
@@ -138015,7 +138017,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-13",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "45e24efa25a0",
@@ -140527,7 +140529,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e16d6f3aea2b",
@@ -140624,7 +140626,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -141230,7 +141232,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -141279,7 +141281,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7df4695238f3",
@@ -141525,7 +141527,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5912b4cde27f",
@@ -142269,7 +142271,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -143443,7 +143445,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -143643,7 +143645,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2d2ab5b43507",
@@ -144983,7 +144985,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "29a21333d05b",
@@ -145675,7 +145677,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "79281fe4d39e",
@@ -145926,7 +145928,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "73cea7a6a3fa",
@@ -147585,7 +147587,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-21",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ba9e6ad850da",
@@ -148781,7 +148783,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2e742e6df641",
@@ -150081,7 +150083,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -151053,7 +151055,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-23",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "866f6ec877ab",
@@ -151144,7 +151146,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-23",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e9c3bfd2ef83",
@@ -151345,7 +151347,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-23",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -152030,7 +152032,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-23",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "17de3247dc83",
@@ -153483,7 +153485,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-27",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -154574,7 +154576,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-27",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ee0c2612b022",
@@ -155577,7 +155579,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-28",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "790fa6ee3512",
@@ -156059,7 +156061,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-28",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ad380f47d9bf",
@@ -158101,7 +158103,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-10-29",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -159150,7 +159152,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a3fa00c9c509",
@@ -159593,7 +159595,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -159692,7 +159694,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -160246,7 +160248,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -161176,7 +161178,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e825cdf42b58",
@@ -164424,7 +164426,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ad36dff7c3ff",
@@ -167122,7 +167124,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -167171,7 +167173,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -167220,7 +167222,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -167862,7 +167864,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -168380,7 +168382,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "9ad62b30eb29",
@@ -170490,7 +170492,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-06",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "296663d8e290",
@@ -171449,7 +171451,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "cc4d8b878b92",
@@ -171542,7 +171544,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6edc7e2807eb",
@@ -171694,7 +171696,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -172154,7 +172156,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "cee13365a4b1",
@@ -173239,7 +173241,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -173436,7 +173438,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -173486,7 +173488,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -173780,7 +173782,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -173830,7 +173832,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-11-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -175983,7 +175985,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-11-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -176769,7 +176771,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "53d1b33618ca",
@@ -177372,7 +177374,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5546d541142a",
@@ -177478,7 +177480,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ca2487dcaff1",
@@ -178269,7 +178271,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "47ec4a131e43",
@@ -178372,7 +178374,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -178900,7 +178902,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -180620,7 +180622,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "8d06e0980d71",
@@ -181860,7 +181862,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "764a49c9f131",
@@ -182261,7 +182263,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e6dc344cb121",
@@ -182356,7 +182358,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "07b03b19ef93",
@@ -184655,7 +184657,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -186319,7 +186321,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -188682,7 +188684,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-19",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -189012,7 +189014,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-19",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -189967,7 +189969,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "15106beb8c14",
@@ -191427,7 +191429,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4c45372f56c4",
@@ -192070,7 +192072,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3bfa0cf67986",
@@ -192535,7 +192537,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "f988a7fc814c",
@@ -193146,7 +193148,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -193196,7 +193198,7 @@
     "status": "마감",
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -193212,7 +193214,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128129": {
     "id": "PBLN_000000000128129",
@@ -193244,7 +193247,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "699b870600eb",
@@ -193783,7 +193786,7 @@
     "status": "마감",
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -193799,7 +193802,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128119": {
     "id": "PBLN_000000000128119",
@@ -193882,7 +193886,7 @@
     "status": "마감",
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -193898,7 +193902,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128116": {
     "id": "PBLN_000000000128116",
@@ -193931,7 +193936,7 @@
     "status": "마감",
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -193947,7 +193952,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128115": {
     "id": "PBLN_000000000128115",
@@ -194029,7 +194035,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "557a397bee75",
@@ -194602,7 +194608,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -195428,7 +195434,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -196626,7 +196632,7 @@
     "status": "마감",
     "firstSeen": "2026-11-27",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -196642,7 +196648,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128176": {
     "id": "PBLN_000000000128176",
@@ -196917,7 +196924,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -197370,7 +197377,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "50a38045ad10",
@@ -197820,7 +197827,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-28",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -198279,7 +198286,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-11-28",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "441dc0751f59",
@@ -198735,7 +198742,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d2ff565ce08e",
@@ -199221,7 +199228,7 @@
     "status": "마감",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -199237,7 +199244,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128184": {
     "id": "PBLN_000000000128184",
@@ -199566,7 +199574,7 @@
     "status": "마감",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -199582,7 +199590,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128217": {
     "id": "PBLN_000000000128217",
@@ -199664,7 +199673,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a06c8c6d2698",
@@ -199805,7 +199814,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -199855,7 +199864,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "459673fbdb9c",
@@ -200166,7 +200175,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -200217,7 +200226,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -200677,7 +200686,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5f4ba3b245a8",
@@ -200775,7 +200784,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -201274,7 +201283,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -201417,7 +201426,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e73e8dd3b0ff",
@@ -201565,7 +201574,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b75dfc122555",
@@ -201862,7 +201871,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -201913,7 +201922,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -202016,7 +202025,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -202067,7 +202076,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -202229,7 +202238,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "330fd76d5deb",
@@ -202375,7 +202384,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -202426,7 +202435,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -202633,7 +202642,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -202683,7 +202692,7 @@
     "status": "마감",
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -202699,7 +202708,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128259": {
     "id": "PBLN_000000000128259",
@@ -202977,7 +202987,7 @@
     "status": "마감",
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -202993,7 +203003,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128253": {
     "id": "PBLN_000000000128253",
@@ -203227,7 +203238,7 @@
     "status": "마감",
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -203243,7 +203254,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128250": {
     "id": "PBLN_000000000128250",
@@ -203423,7 +203435,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "db6084d66ea6",
@@ -203670,7 +203682,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -203721,7 +203733,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1b3e3cecdf94",
@@ -203817,7 +203829,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -204009,7 +204021,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2fffab900603",
@@ -204260,7 +204272,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -204309,7 +204321,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "99c75dbef37e",
@@ -205019,7 +205031,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "653adb8ca126",
@@ -205171,7 +205183,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -205681,7 +205693,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -205731,7 +205743,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5e6d1cbdca8b",
@@ -205925,7 +205937,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -206317,7 +206329,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "74cd27d7bc66",
@@ -206872,7 +206884,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "b62342ea5f07",
@@ -206966,7 +206978,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "2b7463077b43",
@@ -207061,7 +207073,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -207276,7 +207288,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "137a9036199e",
@@ -207468,7 +207480,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "97996cef6b82",
@@ -207568,7 +207580,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -207617,7 +207629,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -207666,7 +207678,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -207715,7 +207727,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -207764,7 +207776,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208010,7 +208022,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208059,7 +208071,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208162,7 +208174,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208472,7 +208484,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208573,7 +208585,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208622,7 +208634,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0452aa15fcbf",
@@ -208714,7 +208726,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -208765,7 +208777,7 @@
     "status": "마감",
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -208781,7 +208793,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128345": {
     "id": "PBLN_000000000128345",
@@ -208963,7 +208976,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209178,7 +209191,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -209229,7 +209242,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -209332,7 +209345,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209490,7 +209503,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a71ff62b0192",
@@ -209584,7 +209597,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209633,7 +209646,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209682,7 +209695,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "3b168c572b4c",
@@ -209784,7 +209797,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209833,7 +209846,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -209882,7 +209895,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "6dc2b315b863",
@@ -209979,7 +209992,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -210028,7 +210041,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -210077,7 +210090,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -210126,7 +210139,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "ac2f4abda10b",
@@ -210214,7 +210227,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0c23ffad0a86",
@@ -210301,7 +210314,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -210402,7 +210415,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -210501,7 +210514,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -210551,7 +210564,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "5e79313aa657",
@@ -210651,7 +210664,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -210701,7 +210714,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "173731792f3d",
@@ -210796,7 +210809,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0b401868caea",
@@ -210995,7 +211008,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "7a83d8c866d3",
@@ -211096,7 +211109,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "830446747188",
@@ -211239,7 +211252,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -211289,7 +211302,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -211339,7 +211352,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -211389,7 +211402,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -211439,7 +211452,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d6a8d631164f",
@@ -211536,7 +211549,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "869dd01a561b",
@@ -211724,7 +211737,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -211774,7 +211787,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "908c522f01cf",
@@ -211864,7 +211877,7 @@
     "always": true,
     "status": "상시",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "41142010b3a1",
@@ -211969,7 +211982,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212019,7 +212032,7 @@
     "status": "마감",
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -212035,7 +212048,8 @@
       "detail": "ok",
       "applyFails": 0,
       "detailFails": 0
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "PBLN_000000000128448": {
     "id": "PBLN_000000000128448",
@@ -212067,7 +212081,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212116,7 +212130,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212165,7 +212179,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "65beaea33d0f",
@@ -212259,7 +212273,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212308,7 +212322,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212357,7 +212371,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1b6171c55044",
@@ -212458,7 +212472,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212507,7 +212521,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212558,7 +212572,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -212609,7 +212623,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -212660,7 +212674,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "53ffa7bb321c",
@@ -212770,7 +212784,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "d4ef94428cbd",
@@ -212869,7 +212883,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -212920,7 +212934,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1a6d8b99a14d",
@@ -213079,7 +213093,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -213130,7 +213144,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -213179,7 +213193,7 @@
     "always": false,
     "status": "공고별",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -213228,7 +213242,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "e8429b7f4221",
@@ -213321,7 +213335,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -213370,7 +213384,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "c67b7c90e0e6",
@@ -213463,7 +213477,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -213512,7 +213526,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "1db48649b9de",
@@ -213613,7 +213627,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -213665,7 +213679,7 @@
     "status": "마감",
     "firstSeen": "2026-12-20",
     "lastSeen": "2026-12-22",
-    "removed": false,
+    "removed": true,
     "ai": null,
     "tier": "B",
     "gate": {
@@ -213682,7 +213696,8 @@
       "applyFails": 2,
       "detailFails": 0,
       "why": "신청: HTTP 401"
-    }
+    },
+    "removedAt": "2026-12-23"
   },
   "KS_180007": {
     "id": "KS_180007",
@@ -213716,7 +213731,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -213767,7 +213782,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "71fba335d0f7",
@@ -213860,7 +213875,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "a4dd73a71730",
@@ -213952,7 +213967,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "4995d86334a2",
@@ -214053,7 +214068,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -214104,7 +214119,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "C",
@@ -214134,7 +214149,7 @@
       "선정기준": "",
       "지원내용": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
       "지원유형": "시설ㆍ공간ㆍ보육",
-      "신청기한": "2026-12-10 ~ 2026-12-21",
+      "신청기한": "2026-12-10 ~ 2026-12-23",
       "신청방법": "온라인: https://www.startup-plus.kr/project/PRJ007760",
       "접수기관명": "서울창업허브 창동",
       "소관기관명": "서울창업허브 창동",
@@ -214149,22 +214164,22 @@
       "출처": "K-Startup",
       "수정일시": "2026-12-10"
     },
-    "hash": "113f8839ef8b",
-    "deadline": "2026-12-21",
+    "hash": "a1eb2de13d92",
+    "deadline": "2026-12-23",
     "start": "2026-12-10",
     "always": false,
-    "status": "마감",
+    "status": "마감임박",
     "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-21",
-    "removed": true,
+    "lastSeen": "2026-12-23",
+    "removed": false,
     "ai": null,
     "tier": "C",
     "gate": {
-      "hash": "113f8839ef8b",
+      "hash": "a1eb2de13d92",
       "model": "claude-haiku-5-5",
-      "at": "2026-12-20",
+      "at": "2026-12-23",
       "relevant": false,
-      "reason": "행사 참가자 모집(성과공유회·네트워킹)이며 소상공인 실질 지원이 아님"
+      "reason": "행사 참가자 모집(성과공유회·네트워킹), 창업 기술 보육 중심 행사라 사업자 지원 아님"
     },
     "links": {
       "at": "2026-12-20",
@@ -214266,7 +214281,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214315,7 +214330,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214364,7 +214379,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214413,7 +214428,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214462,7 +214477,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214511,7 +214526,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214560,7 +214575,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "64588e492902",
@@ -214656,7 +214671,7 @@
     "always": false,
     "status": "예정",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214705,7 +214720,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "941208ef250d",
@@ -214802,7 +214817,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214851,7 +214866,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214900,7 +214915,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -214949,7 +214964,7 @@
     "always": false,
     "status": "마감임박",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "0d5759eb9069",
@@ -215047,7 +215062,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -215096,7 +215111,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -215147,7 +215162,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -215198,7 +215213,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": {
       "hash": "21e1c2e452a3",
@@ -215300,7 +215315,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -215351,7 +215366,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -215402,7 +215417,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "A",
@@ -215453,7 +215468,7 @@
     "always": false,
     "status": "접수중",
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "removed": false,
     "ai": null,
     "tier": "B",
@@ -215471,6 +215486,705 @@
       "applyFails": 2,
       "detailFails": 0,
       "why": "신청: UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  "PBLN_000000000128522": {
+    "id": "PBLN_000000000128522",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128522",
+      "서비스명": "2027년 중소기업 인재 키움 플러스 훈련 참여기업 모집 공고(헬로월드랩스)",
+      "서비스목적요약": "중소기업 인재 키움 플러스는 한국산업인력공단이 운영하는 정부지원 직무능력 향상 훈련 사업으로 중소기업 재직자의 직무역량 강화와 기업의 경쟁력 향상을 지원하는 사업입니다.",
+      "지원대상": "중소기업",
+      "지원내용": "중소기업 인재 키움 플러스는 한국산업인력공단이 운영하는 정부지원 직무능력 향상 훈련 사업으로 중소기업 재직자의 직무역량 강화와 기업의 경쟁력 향상을 지원하는 사업입니다.\n\n☞ 중소기업 재직자를 대상으로 직무역량 향상 훈련을 희망하는 기업\n- AI전환(AX) 및 디지털 업무 혁신 역량 강화를 희망하는 기업\n- 기업 맞춤형 직무교육 및 사업장 방문형 훈련을 희망하는 기업\n- 2027년 훈련 참여 의향서를 제출한 기업\n\n☞ 참여 의향서 제출 시 AX 컨설팅 1회 + AX 리포트 무상 제공, 2027년 AX 교육 훈련 참여 우선권 지원",
+      "지원유형": "인력 > 교육/훈련/연수",
+      "신청기한": "2026-12-23 ~ 2026-12-28",
+      "신청방법": "이메일 접수 (ax@helloworldlabs.kr)",
+      "접수기관명": "한국산업인력공단",
+      "소관기관명": "고용노동부",
+      "문의처": "주식회사 헬로월드랩스 ax@helloworldlabs.kr 및 문의처 공고문 참조",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128522",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·인력",
+      "지역": "서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 경북, 경남, 제주",
+      "해시태그": "인력,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,AX훈련,중소기업인재키움플러스,2026,AX,한국산업인력공단,재직자,고용노동부,컨설팅,교육,중소기업",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "24b89477ca82",
+    "deadline": "2026-12-28",
+    "start": "2026-12-23",
+    "always": false,
+    "status": "마감임박",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": {
+      "hash": "24b89477ca82",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-23",
+      "usage": {
+        "in": 3912,
+        "out": 1035
+      },
+      "relevant": true,
+      "easy_title": "2027년 중소기업 인재 키움 플러스 훈련 참여기업 모집 (직원 직무교육·AI 업무혁신 훈련, 헬로월드랩스)",
+      "summary": "중소기업 직원들이 AI 활용, 디지털 업무 혁신 같은 직무교육을 받을 수 있게 정부가 지원하는 훈련 사업이에요. 지금 참여 의향서를 내면 AX(AI전환) 컨설팅과 리포트를 무료로 받을 수 있어요.",
+      "who": "직원(재직자) 직무교육을 원하는 중소기업이 신청할 수 있어요. 특히 AI 전환·디지털 업무 혁신이나 사업장 방문형 맞춤 교육을 원하는 기업이 대상이에요.",
+      "what": "참여 의향서를 내면 AX 컨설팅 1회와 AX 리포트를 무료로 받고, 2027년 AX 교육훈련에 우선 참여할 수 있어요.",
+      "max_amount": null,
+      "checklist": [
+        {
+          "kind": "필수",
+          "text": "중소기업이에요"
+        },
+        {
+          "kind": "필수",
+          "text": "재직 중인 직원의 직무역량 향상 훈련을 원해요"
+        },
+        {
+          "kind": "필수",
+          "text": "2027년 훈련 참여 의향서를 제출해요"
+        },
+        {
+          "kind": "가점",
+          "text": "AI전환(AX)·디지털 업무 혁신 교육을 원해요"
+        },
+        {
+          "kind": "가점",
+          "text": "기업 맞춤형 직무교육이나 사업장 방문형 훈련을 원해요"
+        }
+      ],
+      "cautions": [
+        "접수 기간이 2026년 12월 23일~28일로 매우 짧아요",
+        "신청은 이메일(ax@helloworldlabs.kr)로만 받아요",
+        "훈련기관인 헬로월드랩스를 통해 참여하는 모집이라, 세부 조건은 공고문이나 이메일로 꼭 확인하세요",
+        "지원 내용은 직원 교육·컨설팅이며 현금 지원이 아니에요"
+      ],
+      "targets": [
+        "중소기업"
+      ],
+      "support_types": [
+        "교육·컨설팅"
+      ],
+      "region": "전국",
+      "confidence": "medium",
+      "flags": []
+    },
+    "tier": "B",
+    "gate": {
+      "hash": "24b89477ca82",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": true,
+      "reason": "중소기업 대상 업종 무관 직무훈련 참여 기업 모집, 소상공인도 신청 가능"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "PBLN_000000000128520": {
+    "id": "PBLN_000000000128520",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128520",
+      "서비스명": "[대구] 달성군 2027년 중소기업 경영안정자금(이차보전) 지원계획 공고",
+      "서비스목적요약": "「대구광역시 달성군 중소기업 경영안정자금 이차보전금 지원에 관한 조례」제4조에 따라 2027년도 달성군 중소기업 경영안정자금(이차보전) 지원계획을 다음과 같이 공고합니다.",
+      "지원대상": "중소기업",
+      "지원내용": "「대구광역시 달성군 중소기업 경영안정자금 이차보전금 지원에 관한 조례」제4조에 따라 2027년도 달성군 중소기업 경영안정자금(이차보전) 지원계획을 다음과 같이 공고합니다.\n\n☞ 달성군 내 사업장(사업자등록증명원의 소재지)을 둔 업력 5년 이상의「중소기업기본법」에 의한 중기업 또는 소기업(소상공인은 불가)\n※ 자세한 지원대상 공고문 참조\n\n☞ 융자추천한도 기업당 3억원 이내 지원\n- 이차보전율 : 3.0%\n- 이차보전 지원기간 : 1년\n※ 자세한 지원내용 공고문 참조",
+      "지원유형": "금융 > 융자",
+      "신청기한": "예산 소진시까지",
+      "신청방법": "방문 접수\n- 접수처 : 대구신용보증재단 기업성장지원센터 및 관할영업점\n※ 공고문 참조",
+      "접수기관명": "대구신용보증재단",
+      "소관기관명": "대구광역시",
+      "문의처": "달성군 기업일자리과 053-668-8652 / 대구신용보증재단 053-564-2900",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128520",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·금융",
+      "지역": "대구",
+      "해시태그": "금융,대구,2026,중소기업경영안정자금,대구신용보증재단,경영안정자금,중기업,달성군,이차보전,대구광역시,기초자치단체,소기업,융자,중소기업",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "7c11c060b53b",
+    "deadline": null,
+    "start": null,
+    "always": true,
+    "status": "상시",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": {
+      "hash": "7c11c060b53b",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-23",
+      "usage": {
+        "in": 3808,
+        "out": 1045
+      },
+      "relevant": true,
+      "easy_title": "달성군 2027년 중소기업 경영안정자금 이차보전 (대출이자 일부 지원)",
+      "summary": "대구 달성군에 사업장이 있는 중소기업이 경영안정자금을 대출받으면, 이자 일부(연 3.0%)를 1년간 군에서 대신 내주는 사업입니다.",
+      "who": "달성군에 사업장을 둔 업력 5년 이상의 중기업 또는 소기업이 신청할 수 있어요. 소상공인은 신청할 수 없습니다.",
+      "what": "기업당 최대 3억원까지 융자 추천을 받고, 대출이자 중 3.0%를 1년 동안 지원받을 수 있어요.",
+      "max_amount": "최대 3억원",
+      "checklist": [
+        {
+          "kind": "필수",
+          "text": "사업자등록증명원상 소재지가 대구 달성군이에요"
+        },
+        {
+          "kind": "필수",
+          "text": "업력이 5년 이상이에요"
+        },
+        {
+          "kind": "필수",
+          "text": "「중소기업기본법」상 중기업 또는 소기업이에요"
+        },
+        {
+          "kind": "제외",
+          "text": "소상공인에 해당하면 신청할 수 없어요"
+        }
+      ],
+      "cautions": [
+        "소상공인은 신청 대상이 아니에요. 소기업이라도 소상공인 기준에 해당하면 안 됩니다.",
+        "예산이 소진되면 접수가 마감돼요.",
+        "이자 지원은 1년간, 연 3.0%만큼이에요. 나머지 이자와 원금은 직접 갚아야 해요.",
+        "방문 접수만 가능해요(대구신용보증재단 기업성장지원센터 및 관할 영업점).",
+        "자세한 조건은 공고문 원문을 꼭 확인하세요. 문의: 달성군 기업일자리과 053-668-8652, 대구신용보증재단 053-564-2900"
+      ],
+      "targets": [
+        "중소기업"
+      ],
+      "support_types": [
+        "자금·대출"
+      ],
+      "region": "대구",
+      "confidence": "medium",
+      "flags": []
+    },
+    "tier": "B",
+    "gate": {
+      "hash": "7c11c060b53b",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": true,
+      "reason": "달성군 소재 업력 5년 이상 소기업 융자 지원(소상공인 제외)"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "PBLN_000000000128519": {
+    "id": "PBLN_000000000128519",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128519",
+      "서비스명": "[경기] 군포시 2027년 중소기업 육성자금 지원계획 공고",
+      "서비스목적요약": "「군포시 중소기업 육성자금 지원 조례」제14조에 따라 2027년 군포시 중소기업 육성자금 지원 계획을 아래와 같이 공고합니다.",
+      "지원대상": "중소기업",
+      "지원내용": "「군포시 중소기업 육성자금 지원 조례」제14조에 따라 2027년 군포시 중소기업 육성자금 지원 계획을 아래와 같이 공고합니다.\n\n☞ 공장등록을 필한 관내 중소 제조기업\n\n☞ 업체당 3억원 이내(기 대출잔액 포함) 융자 지원\n- 융자기간 : 1~3년(만기일시상환또는 기한 내 분할상환) ※중도상환 시 수수료 면제\n- 이자차액 보전 2.0%\n- 군포시 우수기업, 여성기업, 청년기업 : 3.0%",
+      "지원유형": "금융 > 융자",
+      "신청기한": "연중 수시 접수",
+      "신청방법": "방문 접수 \n- 접수처 : NH농협은행 군포시지부 및 관내지점\n- NH농협은행 군포시지부 : 군포시 산본로 323번길 16-5, 2층(산본동, 농협건물)",
+      "접수기관명": "기초자치단체",
+      "소관기관명": "경기도",
+      "문의처": "군포시 기업일자리과 031-390-0817 / NH농협은행 군포시지부 031-390-5631, 5650",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128519",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·금융",
+      "지역": "경기",
+      "해시태그": "금융,경기,2026,중소기업육성자금,운전자금,군포시,기초자치단체,경기도,제조업,중소기업,융자,이자차액",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "961cac2f558c",
+    "deadline": null,
+    "start": null,
+    "always": true,
+    "status": "상시",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": {
+      "hash": "961cac2f558c",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-23",
+      "usage": {
+        "in": 3761,
+        "out": 653
+      },
+      "relevant": true,
+      "easy_title": "군포시 2027년 중소기업 육성자금 (제조기업 대출 이자 지원)",
+      "summary": "군포시에 공장등록을 한 중소 제조기업이 은행 대출을 받으면 시가 이자 일부를 대신 내주는 융자 지원이에요. 연중 수시로 NH농협은행에서 신청할 수 있어요.",
+      "who": "군포시 안에 공장등록을 마친 중소 제조기업이 신청할 수 있어요.",
+      "what": "업체당 3억원 이내(기존 대출잔액 포함)로 1~3년간 융자를 받을 수 있고, 이자 중 2.0%를 시가 보전해 줘요. 군포시 우수기업·여성기업·청년기업은 3.0%까지 보전돼요.",
+      "max_amount": "최대 3억원",
+      "checklist": [
+        {
+          "kind": "필수",
+          "text": "중소 제조기업이에요"
+        },
+        {
+          "kind": "필수",
+          "text": "군포시 관내에 공장등록을 마쳤어요"
+        },
+        {
+          "kind": "가점",
+          "text": "군포시 우수기업·여성기업·청년기업이면 이자 보전이 2.0%에서 3.0%로 올라가요"
+        }
+      ],
+      "cautions": [
+        "한도 3억원에는 이미 받은 육성자금 대출잔액도 포함돼요",
+        "공장등록을 마친 제조기업만 대상이라 일반 소매·음식점 등은 해당되지 않아요",
+        "시는 이자 일부만 보전해 주고 원금은 직접 갚아야 해요 (1~3년, 만기일시 또는 분할상환, 중도상환 수수료 면제)",
+        "온라인 신청은 안 되고 NH농협은행 군포시지부 및 관내지점에 직접 방문해야 해요"
+      ],
+      "targets": [
+        "중소기업"
+      ],
+      "support_types": [
+        "자금·대출"
+      ],
+      "region": "경기",
+      "confidence": "high",
+      "flags": []
+    },
+    "tier": "B",
+    "gate": {
+      "hash": "961cac2f558c",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": true,
+      "reason": "관내 소규모 제조기업 대상 중소기업 육성자금 융자, 이자차액 보전 지원"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "PBLN_000000000128513": {
+    "id": "PBLN_000000000128513",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128513",
+      "서비스명": "[강원] 2027년 농촌융복합활성화 기능보강지원 사업대상자 선정 공모 공고",
+      "서비스목적요약": "강원특별자치도 농촌융복합산업의 지속적인 사후관리 체계구축을 통한 정책의 실효성 확보와 경쟁력을 갖춘 농촌산업화 체계 확립 목적으로 추진하는「2027년 농촌융복합활성화 기능보강 지원사업」선정을 위해 다음과 같이 공고합니다.",
+      "지원대상": "중소기업",
+      "지원내용": "강원특별자치도 농촌융복합산업의 지속적인 사후관리 체계구축을 통한 정책의 실효성 확보와 경쟁력을 갖춘 농촌산업화 체계 확립 목적으로 추진하는「2027년 농촌융복합활성화 기능보강 지원사업」선정을 위해 다음과 같이 공고합니다.\n\n☞ 농업법인(영농조합법인, 농업회사법인), 도내 농촌융복합인증 경영체(예비인증 포함)\n\n☞ 생산기반시설 및 설비 지원, HACCP 인증 시설 구축 등 지원",
+      "지원유형": "경영 > 시설/입지지원",
+      "신청기한": "2026-12-22 ~ 2027-01-21",
+      "신청방법": "방문 접수\n- 접수처 : 시군별 농촌융복합산업화 지원 담당부서",
+      "접수기관명": "직접수행",
+      "소관기관명": "강원특별자치도",
+      "문의처": "춘천시 푸드테크산업과 033-250-4429 / 원주시 로컬푸드과 033-737-4133 / 강릉시 농정과 033-640-5168 및 시군 담당부서 공고문 3P 참조",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128513",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·경영",
+      "지역": "강원",
+      "해시태그": "기술,경영,강원,생산기반시설,농촌융복합인증,2026,예비인증,강원특별자치도,영농조합법인,농업회사법인,설비,농업법인,HACCP,인증,직접수행",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "d7b9f4414545",
+    "deadline": "2027-01-21",
+    "start": "2026-12-22",
+    "always": false,
+    "status": "접수중",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": null,
+    "tier": "B",
+    "gate": {
+      "hash": "d7b9f4414545",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": false,
+      "reason": "농업법인·농촌융복합 인증 경영체 전용 지원으로 일반 소상공인 신청 대상이 아님"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "PBLN_000000000128512": {
+    "id": "PBLN_000000000128512",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128512",
+      "서비스명": "2027년 중소기업 정책자금 융자계획 공고",
+      "서비스목적요약": "「중소기업진흥에 관한 법률」 제66조 및 제67조에 따른 “2027년도 중소기업 정책자금 융자계획”을 다음과 같이 공고합니다.",
+      "지원대상": "중소기업",
+      "지원내용": "「중소기업진흥에 관한 법률」 제66조 및 제67조에 따른 “2027년도 중소기업 정책자금 융자계획”을 다음과 같이 공고합니다.\n\n☞「중소기업기본법」 제2조에 따른 중소기업으로 사업별 정책자금 신청대상에 해당하는 기업\n- 성장잠재력은 높지만 정보비대칭 및 담보 위주의 관행으로 민간 금융기관에서 자금 조달이 어려운 성장유망 중소벤처기업\n※ 자세한 지원대상 공고문 참조\n\n☞ 직접융자 및 이차보전 지원\n- 창업기업 지원자금, 성장기업지원자금, 재도약 지원자금, 긴급경영안정ㆍ공급망 지원자금\n- (직접융자) 기술ㆍ사업성이 우수하고 미래성장 가능성이 높지만 민간금융기관 이용이 어려운 기업에 직접ㆍ대리 대출, 융자에 투자요소를 복합한 투·융자(성장공유형대출, 투자조건부융자)로 지원\n- (이차보전) 신용 및 담보 여력 등 민간은행 대출이 가능한 기술ㆍ사업성 우수 중소벤처기업의 이자부담 지원\n※ 자세한 지원내용 공고문 참조",
+      "지원유형": "금융 > 융자",
+      "신청기한": "예산 소진시까지",
+      "신청방법": "온라인 접수 (중소벤처기업진흥공단 누리집)",
+      "접수기관명": "중소벤처기업진흥공단",
+      "소관기관명": "중소벤처기업부",
+      "문의처": "정책자금 전담콜센터 1811-3655 / 중소기업 통합콜센터 국번없이 1357",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128512",
+      "온라인신청사이트URL": "https://digital.kosmes.or.kr/dh/map/main.do",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·금융",
+      "지역": "서울, 부산, 대구, 인천, 광주, 대전, 울산, 세종, 경기, 강원, 충북, 충남, 전북, 경북, 경남, 제주",
+      "해시태그": "금융,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,공급망지원자금,긴급경영안정지원자금,성장기업지원자금,직접융자,2026,재도약지원자금,창업기업지원자금,중소기업정책자금,지원자금,중소벤처기업,중소벤처기업진흥공단,이차보전,중소벤처기업부,융자,중소기업",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "c1f265db7555",
+    "deadline": null,
+    "start": null,
+    "always": true,
+    "status": "상시",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": {
+      "hash": "c1f265db7555",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-23",
+      "usage": {
+        "in": 4022,
+        "out": 846
+      },
+      "relevant": true,
+      "easy_title": "2027년 중소기업 정책자금 융자계획 공고 (중진공 정책자금 대출)",
+      "summary": "중소벤처기업부가 중소기업에 정책자금을 빌려주거나 은행 대출 이자를 일부 지원해 주는 2027년 융자 공고예요. 창업·성장·재도약·긴급경영안정 등 목적별로 자금이 나뉘어 있어요.",
+      "who": "중소기업기본법상 중소기업으로, 사업별 정책자금 신청대상에 해당하는 기업이 받을 수 있어요. 특히 성장 가능성은 높은데 담보 위주 관행 때문에 은행 대출이 어려운 기업이 대상이에요.",
+      "what": "중진공이 직접·대리 대출이나 투·융자(성장공유형대출, 투자조건부융자)로 자금을 빌려주거나, 은행 대출이 가능한 기업에는 이자 부담을 덜어주는 이차보전을 지원해요. 세부 금리·한도는 공고문을 확인해야 해요.",
+      "max_amount": null,
+      "checklist": [
+        {
+          "kind": "필수",
+          "text": "중소기업기본법 제2조에 따른 중소기업이에요"
+        },
+        {
+          "kind": "필수",
+          "text": "신청하려는 자금(창업·성장·재도약·긴급경영안정 등)의 사업별 신청대상에 해당해요"
+        },
+        {
+          "kind": "택1",
+          "text": "(직접융자) 기술·사업성이 우수하지만 민간 금융기관 이용이 어려워요"
+        },
+        {
+          "kind": "택1",
+          "text": "(이차보전) 신용·담보 여력이 있어 은행 대출이 가능한 기술·사업성 우수 기업이에요"
+        }
+      ],
+      "cautions": [
+        "예산이 소진되면 접수가 마감되니 서둘러 신청하세요.",
+        "중소벤처기업진흥공단 누리집에서 온라인으로만 접수해요.",
+        "대출(융자)이므로 갚아야 하는 돈이에요. 금리·한도·상환 조건은 공고문 원문에서 꼭 확인하세요.",
+        "자금 종류별로 신청대상이 다르니 내 상황에 맞는 자금을 먼저 고르세요. 문의: 1811-3655 / 1357"
+      ],
+      "targets": [
+        "중소기업",
+        "스타트업",
+        "소상공인",
+        "폐업·재창업"
+      ],
+      "support_types": [
+        "자금·대출"
+      ],
+      "region": "전국",
+      "confidence": "medium",
+      "flags": []
+    },
+    "tier": "B",
+    "gate": {
+      "hash": "c1f265db7555",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": true,
+      "reason": "중소기업 대상 정책자금 융자로 소상공인 사장님도 신청 가능"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": "unsure",
+      "detail": "ok",
+      "applyFails": 1,
+      "detailFails": 0,
+      "why": "신청: UND_ERR_CONNECT_TIMEOUT"
+    }
+  },
+  "PBLN_000000000128509": {
+    "id": "PBLN_000000000128509",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128509",
+      "서비스명": "[전남광주] 진도군 2027년 진도아리랑 농수산물 택배비 지원사업 신청 공고",
+      "서비스목적요약": "농어업인의 유통비용 부담 경감 및 농수특산물 직거래 활성화를 위한「2027년 진도아리랑 농수산물 택배비 지원사업」을 다음과 같이 공고하오니, 사업 희망자는 신청하여 주시기 바랍니다.",
+      "지원대상": "중소기업",
+      "지원내용": "농어업인의 유통비용 부담 경감 및 농수특산물 직거래 활성화를 위한「2027년 진도아리랑 농수산물 택배비 지원사업」을 다음과 같이 공고하오니, 사업 희망자는 신청하여 주시기 바랍니다.\n\n☞ 관내 거주 본인이 직접 생산한 농ㆍ수산물 및 농ㆍ수산물 가공품을 직거래하는 사업자 및 단체\n\n☞ 농ㆍ수산물 택배비 일부 지원\n- 개인 200만원, 법인ㆍ단체 300만원 이하 보조 지원",
+      "지원유형": "경영 > 디자인/상품화/사업화",
+      "신청기한": "2026-12-21 ~ 2027-01-06",
+      "신청방법": "방문 접수\n- 접수처 : 읍ㆍ면사무소",
+      "접수기관명": "기초자치단체",
+      "소관기관명": "전남광주통합특별시",
+      "문의처": "진도군 대표전화 061-544-2181, 2182 / 진도군 농수산유통기획팀 061-540-1146",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128509",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·경영",
+      "지역": "광주",
+      "해시태그": "경영,전남광주,진도아리랑,전남광주통합특별시,농수산가공품,2026,진도군,택배비,농수산물,기초자치단체,농산물,수산물,가공품",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "17a2329c4f07",
+    "deadline": "2027-01-06",
+    "start": "2026-12-21",
+    "always": false,
+    "status": "접수중",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": null,
+    "tier": "B",
+    "gate": {
+      "hash": "17a2329c4f07",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": false,
+      "reason": "농어업인 직접 생산품 직거래 대상으로 일반 소상공인 가게·온라인몰 사장님은 해당 제한이 커 농어민 전용에 가까움"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "PBLN_000000000128508": {
+    "id": "PBLN_000000000128508",
+    "source": "bizinfo",
+    "src": {
+      "서비스ID": "PBLN_000000000128508",
+      "서비스명": "[전남광주] 진도군 2027년 포장재 제작 지원사업 신청 공고",
+      "서비스목적요약": "농수특산품의 상품성 향상 및 유통 경쟁력 강화를 위한「2027년 포장재 제작 지원사업」을 다음과 같이 공고하오니, 사업 희망자는 신청하여 주시기 바랍니다.",
+      "지원대상": "중소기업",
+      "지원내용": "농수특산품의 상품성 향상 및 유통 경쟁력 강화를 위한「2027년 포장재 제작 지원사업」을 다음과 같이 공고하오니, 사업 희망자는 신청하여 주시기 바랍니다.\n\n☞ 농업법인ㆍ생산자단체, 작목반, 마을회, 어촌계, 농수산유통ㆍ가공업체, 청년창업인, 사업자등록증을 필한 개인 사업자 등\n\n☞ 소비자 요구에 부응하는 다양한 포장재 제작비 50% 지원(업체 당 10백만원 이내(보조한도 5백만원))\n- 전년도 매출 규모별 차등 지원\n※ 공동브랜드 '진도아리랑' 포장재 디자인 의무 사용",
+      "지원유형": "경영 > 디자인/상품화/사업화",
+      "신청기한": "2026-12-21 ~ 2027-01-06",
+      "신청방법": "방문 접수\n- 접수처 : 읍ㆍ면사무소",
+      "접수기관명": "기초자치단체",
+      "소관기관명": "전남광주통합특별시",
+      "문의처": "진도군 대표전화 061-544-2181, 2182 / 진도군 농수산유통기획팀 061-540-1146",
+      "상세조회URL": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128508",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "기업지원·경영",
+      "지역": "광주",
+      "해시태그": "경영,전남광주,진도아리랑,청년창업인,농수산가공업체,농수산유통업체,마을회,전남광주통합특별시,2026,농수특산품,작목반,어촌계,생산자단체,진도군,포장재,개인사업자,농업법인,기초자치단체",
+      "출처": "기업마당",
+      "수정일시": "2026-12-23"
+    },
+    "hash": "1dc41a912c58",
+    "deadline": "2027-01-06",
+    "start": "2026-12-21",
+    "always": false,
+    "status": "접수중",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": {
+      "hash": "1dc41a912c58",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-23",
+      "usage": {
+        "in": 3811,
+        "out": 1135
+      },
+      "relevant": true,
+      "easy_title": "진도군 2027년 포장재 제작 지원사업 (농수특산품 포장재 제작비 50% 지원)",
+      "summary": "진도군에서 농수특산품 포장재를 만들 때 드는 제작비의 절반을 지원해 드리는 사업이에요. 상품을 더 보기 좋게 만들어 잘 팔리도록 돕는 게 목적입니다.",
+      "who": "농업법인·생산자단체, 작목반, 마을회, 어촌계, 농수산 유통·가공업체, 청년창업인, 사업자등록을 마친 개인 사업자 등이 신청할 수 있어요.",
+      "what": "포장재 제작비의 50%를 지원해요. 업체당 사업비 1,000만원 이내에서 보조금은 최대 500만원이고, 전년도 매출 규모에 따라 차등 지원됩니다.",
+      "max_amount": "최대 500만원",
+      "checklist": [
+        {
+          "kind": "택1",
+          "text": "농업법인 또는 생산자단체예요"
+        },
+        {
+          "kind": "택1",
+          "text": "작목반, 마을회, 어촌계예요"
+        },
+        {
+          "kind": "택1",
+          "text": "농수산물 유통·가공업체예요"
+        },
+        {
+          "kind": "택1",
+          "text": "청년창업인이에요"
+        },
+        {
+          "kind": "택1",
+          "text": "사업자등록증이 있는 개인 사업자예요"
+        },
+        {
+          "kind": "필수",
+          "text": "농수특산품 포장재를 제작할 계획이 있어요"
+        },
+        {
+          "kind": "필수",
+          "text": "공동브랜드 '진도아리랑' 포장재 디자인을 사용할 수 있어요"
+        }
+      ],
+      "cautions": [
+        "제작비의 50%는 본인이 부담해야 해요 (업체당 사업비 1,000만원 이내, 보조 최대 500만원)",
+        "공동브랜드 '진도아리랑' 디자인을 반드시 써야 해요",
+        "전년도 매출 규모에 따라 지원 금액이 달라져요",
+        "온라인 접수 없이 읍·면사무소에 직접 방문해서 신청해야 해요",
+        "신청 기간이 2026-12-21 ~ 2027-01-06으로 짧아요"
+      ],
+      "targets": [
+        "소상공인",
+        "중소기업"
+      ],
+      "support_types": [
+        "판로·마케팅"
+      ],
+      "region": "광주",
+      "confidence": "medium",
+      "flags": []
+    },
+    "tier": "B",
+    "gate": {
+      "hash": "1dc41a912c58",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": true,
+      "reason": "농수산유통·가공업체와 사업자등록 개인사업자도 신청 가능한 포장재 제작비 50% 지원"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "KS_180022": {
+    "id": "KS_180022",
+    "source": "kstartup",
+    "src": {
+      "서비스ID": "KS_180022",
+      "서비스명": "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "서비스목적요약": "",
+      "지원대상": "1) 신청일 현재 예비기술창업자 또는 창업 5년 미만인 기업\n2) 3개월 내 창업이 가능한 예비창업자\n3) 입주 후 주사업장(소재지)을 호서대학교 서울창업보육센터로 이전(필수)\n4) 기업부설연구소 및 연구개발전담부서 단독 입주 가능\n(일반기업,1인 창조기업)\n업력: 예비창업자,1년미만,2년미만,3년미만,5년미만",
+      "선정기준": "",
+      "지원내용": "『호서대학교 서울창업보육센터』에서는 혁신적인 아이디어와 기술력을 바탕으로 미래를 선도할 우수 창업기업을 아래와 같이 모집합니다.\n창업기업의 성공적인 성장을 지원하는 호서대학교 서울창업보육센터의 문을 두드려주시기 바랍니다.",
+      "지원유형": "시설ㆍ공간ㆍ보육",
+      "신청기한": "2026-12-22 ~ 2026-12-24",
+      "신청방법": "이메일: sbi@hoseo.edu\n방문: 서울특별시 서초구 남부순환로 2497, 6층(호서대학교 벤처대학원 서울창업 보육센터) 601호(경영지원실)",
+      "접수기관명": "호서대학교 서울창업보육센터",
+      "소관기관명": "호서대학교 서울창업보육센터",
+      "주관구분": "교육기관",
+      "부서명": "서울창업보육센터",
+      "문의처": "02-2059-2384",
+      "상세조회URL": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+      "온라인신청사이트URL": "",
+      "사용자구분": "소상공인",
+      "서비스분야": "고용·창업",
+      "지역": "서울",
+      "출처": "K-Startup",
+      "수정일시": "2026-12-22"
+    },
+    "hash": "b415fbbcda72",
+    "deadline": "2026-12-24",
+    "start": "2026-12-22",
+    "always": false,
+    "status": "마감임박",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": null,
+    "tier": "A",
+    "gate": {
+      "hash": "b415fbbcda72",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": false,
+      "reason": "기술창업·예비기술창업자 대상 보육센터 입주 모집으로 동네 소상공인 사장님 대상 아님"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
+    }
+  },
+  "KS_180021": {
+    "id": "KS_180021",
+    "source": "kstartup",
+    "src": {
+      "서비스ID": "KS_180021",
+      "서비스명": "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+      "서비스목적요약": "",
+      "지원대상": "탄소감축 기술·제품·서비스를 보유하고, 감축효과의 정량화 및 외부사업 방법론 개발·개정·확대가 필요한 국내 중소기업·스타트업\n- 중소기업 확인 요건을 충족하는 기업\n- 관련 자료 제공, 현장 협조 및 검토 의견 반영이 가능한 기업\n※ 아이템 단위로 신청하며, 동일 기업의 복수 아이템도 각각 신청 가능\n※ 기존 방법론을 활용한 탄소감축 사업계획 수립·사업화 지원이 필요한 기업도 신청 가능(컨설팅 내용은 과제별로 조정될 수 있음)\n※ 초기 검증·실증 단계의 과제도 포함하되, 기술의 실체와 감축 원리를 설명할 수 있고 지원기간 내 필요한 자료 확보 및 방법론 개발 추진이 가능한 과제를 대상으로 검토\n(청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업)\n업력: 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+      "선정기준": "",
+      "지원내용": "상생협력재단은 SK이노베이션 컨소시엄과 협력하여, 탄소감축 기술을 보유한 중소기업·스타트업에게 사전 검토부터 감축 방법론 개발까지 전주기 지원하는 「중소기업 탄소감축 상생협력(탄생) 지원과제」 참여 중소기업을 다음과 같이 모집하오니 많은 관심과 참여를 바랍니다.",
+      "지원유형": "사업화",
+      "신청기한": "2026-12-21 ~ 2027-01-07",
+      "신청방법": "이메일: skitansaeng@gmail.com",
+      "접수기관명": "대·중소기업·농어업협력재단 사무총장",
+      "소관기관명": "대·중소기업·농어업협력재단 사무총장",
+      "주관구분": "민간",
+      "부서명": "액셀러레이팅 부문",
+      "문의처": "070-4256-0916",
+      "상세조회URL": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180021",
+      "온라인신청사이트URL": "",
+      "사용자구분": "법인/시설/단체",
+      "서비스분야": "고용·창업",
+      "지역": "전국",
+      "출처": "K-Startup",
+      "수정일시": "2026-12-21"
+    },
+    "hash": "2ddfeef195fc",
+    "deadline": "2027-01-07",
+    "start": "2026-12-21",
+    "always": false,
+    "status": "접수중",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "removed": false,
+    "ai": null,
+    "tier": "B",
+    "gate": {
+      "hash": "2ddfeef195fc",
+      "model": "claude-haiku-5-5",
+      "at": "2026-12-23",
+      "relevant": false,
+      "reason": "탄소감축 기술 보유 중소기업 대상으로 특정 기술 분야 기업 전용이며 동네 소상공인 해당 여지 낮음"
+    },
+    "links": {
+      "at": "2026-12-23",
+      "apply": null,
+      "detail": "ok",
+      "applyFails": 0,
+      "detailFails": 0
     }
   }
 }
